@@ -1,0 +1,58 @@
+{
+  "wemo": {
+    "ended": "2026-01-31",
+    "note": "Belkin switched off the Wemo cloud and app. Models already set up with Apple HomeKit, and the Thread models, keep working.",
+    "source": "https://www.belkin.com/support/wemo"
+  },
+  "soundtouch": {
+    "ended": "2026-05-06",
+    "note": "Bose ended cloud support. Presets and in-app music services stopped. Bluetooth, AirPlay, AUX and local volume control keep working.",
+    "source": "https://www.bose.com/soundtouch-end-of-life"
+  },
+  "neato": {
+    "ended": "2025",
+    "note": "The Neato cloud was shut down, so the app no longer controls the vacuum. The start button on the robot still works.",
+    "source": "https://9to5mac.com/2025/10/27/neato-cloud-shutdown-is-the-latest-example-of-a-failed-company-bricking-smart-products/"
+  },
+  "nest": {
+    "note": "Google already ended app control for the 1st and 2nd generation Nest Learning Thermostat on 2025-10-25.",
+    "source": "https://support.google.com/googlenest/answer/16233096?hl=en"
+  },
+  "cast": {
+    "verdict": "partly",
+    "note": "It is controlled on your network, but casting loads its player from the internet and voice features run on Google's servers.",
+    "name": "Google Cast"
+  },
+  "playstation_network": {
+    "verdict": "partly",
+    "note": "The console itself runs at home. Online play, downloads and account features need Sony's servers."
+  },
+  "xbox": {
+    "verdict": "partly",
+    "note": "The console itself runs at home. Online play, downloads and account features need Microsoft's servers."
+  },
+  "aidot": {
+    "verdict": "partly",
+    "note": "It is controlled on your network, but setting it up asks for the maker's account."
+  },
+  "mitsubishi_comfort": {
+    "verdict": "partly",
+    "note": "It is controlled on your network, but setting it up asks for the maker's account."
+  },
+  "ipp": {
+    "name": "Printer"
+  },
+  "homekit_controller": {
+    "name": "HomeKit gadget"
+  },
+  "matter": {
+    "name": "Matter gadget"
+  },
+  "alexa_devices": {
+    "also": [
+      "echo",
+      "amazon echo",
+      "echo dot"
+    ]
+  }
+}

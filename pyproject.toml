@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "outlive"
+description = "Find out which of your smart gadgets would outlive the company that made them."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE", "src/outlive/data/LICENSE-APACHE-2.0.txt", "src/outlive/data/NOTICE.txt"]
+authors = [{ name = "Jogendra" }]
+keywords = ["smart home", "iot", "right to repair", "local control", "home network"]
+dynamic = ["version"]
+dependencies = []
+
+[project.optional-dependencies]
+card = ["pillow>=10.1"]
+
+[project.scripts]
+outlive = "outlive.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "pillow>=10.1", "ruff"]
+
+[tool.hatch.version]
+path = "src/outlive/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/outlive"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "RUF"]
+ignore = ["S101", "S314", "S405", "S603", "S605", "S607", "UP006", "UP035", "UP045", "UP007", "RUF001"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

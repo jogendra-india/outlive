@@ -1,0 +1,11 @@
+gadgets.json is derived from the integration manifests of Home Assistant Core
+(https://github.com/home-assistant/core), Copyright the Home Assistant authors,
+licensed under the Apache License 2.0. A copy is in LICENSE-APACHE-2.0.txt.
+
+Changes made: only the name, category, connection type and discovery patterns
+were kept; very broad patterns were removed; the connection type was turned
+into a simple verdict by tools/build_data.py. The exact source commit is
+recorded inside gadgets.json.
+
+This project is not affiliated with or endorsed by Home Assistant or any of the
+companies named in the data. Product names belong to their owners.
