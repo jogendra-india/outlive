@@ -10,6 +10,8 @@ Belkin switched off the Wemo cloud. Bose ended cloud support for SoundTouch. The
 
 *A made-up home, drawn by `outlive demo --card`.*
 
+> **Early version.** So far `outlive` has only been tested on a simulated home, not on real gadgets. Treat its answers as a first hint, and please [report what it gets wrong](https://github.com/jogendra-india/outlive/issues).
+
 ## Try it
 
 You need Python 3.9 or newer, and nothing else. With [uv](https://docs.astral.sh/uv/):
@@ -83,11 +85,11 @@ It does not try passwords, scan ports or change any setting. It refuses networks
 
 ## What has been tested
 
-- Automated tests on Linux with Python 3.9, 3.11, 3.12 and 3.13
+- Automated tests on Linux, macOS and Windows, with Python versions from 3.9 to 3.14. They check the matching and the parsing, and do not scan a network
 - A full scan of a simulated home on Linux: eight stand-in gadgets that answer over real network sockets (`sudo python3 tools/simulated_home.py`)
 - A scan of real discovery software on Linux: Avahi, MiniDLNA and dnsmasq
 
-Not tested yet: physical gadgets, real home routers, macOS and Windows. If you try it on one of these, please open an issue with what it got right and wrong. Remove names and addresses first.
+Not tested yet: physical gadgets, real home routers, and a real scan on macOS or Windows. If you try it on one of these, please open an issue with what it got right and wrong. Remove names and addresses first.
 
 ## Help make it better
 
